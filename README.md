@@ -2,6 +2,7 @@
 
 **Course:** Programming Application, Ariel University  
 **Team:** Kibreab Gebrecherkos & Neaye Gebresslasie  
+**Repository:** https://github.com/kibreabgebrecherkos-hash/stage2-diffusion-hallucinations  
 **Stage 1 link:** our literature review covered text hallucination (Lu et al., ICLR 2025), hallucinations in generative restoration/inpainting (Cohen et al., NeurIPS 2024) and controlled hallucination synthesis (HalluGen, Kim et al., CVPR 2026). Stage 2 reproduces these effects on real photos.
 
 ## Contents
