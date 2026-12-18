@@ -1,15 +1,15 @@
 {
-  "created": "2026-12-18T11:29:01",
+  "created": "2026-12-18T13:01:06",
   "dataset": "MS COCO 2017 validation split (https://cocodataset.org)",
   "models": {
     "inpainting_model": "stable-diffusion-v1-5/stable-diffusion-inpainting",
     "inpainting_model_revision": "8a4288a76071f7280aedbdb3253bdb9e9d5d84bb",
     "segmentation_model": "CIDAS/clipseg-rd64-refined",
     "segmentation_model_revision": "999e0328d9e10b484360c477313983f9afdd7050",
-    "torch": "2.16.0+cu132",
+    "torch": "2.14.1+cu130",
     "diffusers": "0.43.0",
-    "transformers": "5.27.1",
-    "device": "cpu"
+    "transformers": "5.24.1",
+    "device": "cuda"
   },
   "generation": {
     "pipeline": "StableDiffusionInpaintPipeline",

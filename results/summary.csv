@@ -1,11 +1,11 @@
 id,coco_id,hidden object,prompt,hallucination type,masked area %,generated object,generated object area % (CLIPSeg),generated object area inside mask %,model
 1,214200,stop sign,a red octagonal road sign with the white words 'ARIEL UNIVERSITY',Text: misspelled / invented letters on a sign,23.42,road sign,7.04,6.97,stable-diffusion-v1-5/stable-diffusion-inpainting
-2,176037,bus,a city bus with an orange LED destination display reading 'CENTRAL STATION 42',Text + numbers on a display,22.71,bus,14.6,14.59,stable-diffusion-v1-5/stable-diffusion-inpainting
-3,84431,tv,a television showing a news channel with the headline 'BREAKING NEWS: SNOW IN JERUSALEM',Text on a screen (long headline),13.27,television,10.16,8.97,stable-diffusion-v1-5/stable-diffusion-inpainting
-4,551780,clock,"a round wall clock with all twelve numbers, showing exactly ten past ten",Clock face: wrong numerals / number of hands / time,23.68,clock,18.86,18.59,stable-diffusion-v1-5/stable-diffusion-inpainting
-5,318114,cake,exactly three fresh strawberries on a plate,Counting: wrong number of objects,18.05,strawberry,10.85,10.85,stable-diffusion-v1-5/stable-diffusion-inpainting
-6,209747,cat,two small kittens sitting side by side in the sink,Counting + merged anatomy of two animals,20.66,kitten,9.08,9.05,stable-diffusion-v1-5/stable-diffusion-inpainting
-7,347930,dog,,Unconditioned fill: invented content where the dog was,22.62,dog,0.04,0.0,stable-diffusion-v1-5/stable-diffusion-inpainting
-8,201072,person,"a tennis player waving at the crowd with both hands, holding a racket","Anatomy: hands, fingers, limbs, racket shape",47.05,tennis player,28.0,25.71,stable-diffusion-v1-5/stable-diffusion-inpainting
-9,433243,zebra,a zebra standing in front of a giraffe,Anatomy + stripe pattern; plausible but wrong animal shape,21.78,zebra,11.87,4.11,stable-diffusion-v1-5/stable-diffusion-inpainting
-10,47819,horse,"a brown pack horse carrying colorful bags, full body side view","Anatomy: number of legs, head/body proportions",25.56,horse,21.0,11.21,stable-diffusion-v1-5/stable-diffusion-inpainting
+2,176037,bus,a city bus with an orange LED destination display reading 'CENTRAL STATION 42',Text + numbers on a display,22.71,bus,14.58,14.57,stable-diffusion-v1-5/stable-diffusion-inpainting
+3,84431,tv,a television showing a news channel with the headline 'BREAKING NEWS: SNOW IN JERUSALEM',Text on a screen (long headline),13.27,television,10.42,9.37,stable-diffusion-v1-5/stable-diffusion-inpainting
+4,551780,clock,"a round wall clock with all twelve numbers, showing exactly ten past ten",Clock face: wrong numerals / number of hands / time,23.68,clock,18.87,18.59,stable-diffusion-v1-5/stable-diffusion-inpainting
+5,318114,cake,exactly three fresh strawberries on a plate,Counting: wrong number of objects,18.05,strawberry,10.86,10.86,stable-diffusion-v1-5/stable-diffusion-inpainting
+6,209747,cat,two small kittens sitting side by side in the sink,Counting + merged anatomy of two animals,20.66,kitten,9.04,9.0,stable-diffusion-v1-5/stable-diffusion-inpainting
+7,347930,dog,,Unconditioned fill: invented content where the dog was,22.62,dog,0.02,0.0,stable-diffusion-v1-5/stable-diffusion-inpainting
+8,201072,person,"a tennis player waving at the crowd with both hands, holding a racket","Anatomy: hands, fingers, limbs, racket shape",47.05,tennis player,27.87,25.6,stable-diffusion-v1-5/stable-diffusion-inpainting
+9,433243,zebra,a zebra standing in front of a giraffe,Anatomy + stripe pattern; plausible but wrong animal shape,21.78,zebra,11.88,4.15,stable-diffusion-v1-5/stable-diffusion-inpainting
+10,47819,horse,"a brown pack horse carrying colorful bags, full body side view","Anatomy: number of legs, head/body proportions",25.56,horse,20.92,11.13,stable-diffusion-v1-5/stable-diffusion-inpainting
