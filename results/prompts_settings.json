@@ -1,0 +1,272 @@
+{
+  "created": "2026-12-18T11:29:01",
+  "dataset": "MS COCO 2017 validation split (https://cocodataset.org)",
+  "models": {
+    "inpainting_model": "stable-diffusion-v1-5/stable-diffusion-inpainting",
+    "inpainting_model_revision": "8a4288a76071f7280aedbdb3253bdb9e9d5d84bb",
+    "segmentation_model": "CIDAS/clipseg-rd64-refined",
+    "segmentation_model_revision": "999e0328d9e10b484360c477313983f9afdd7050",
+    "torch": "2.16.0+cu132",
+    "diffusers": "0.43.0",
+    "transformers": "5.27.1",
+    "device": "cpu"
+  },
+  "generation": {
+    "pipeline": "StableDiffusionInpaintPipeline",
+    "num_inference_steps": 30,
+    "guidance_scale": 7.5,
+    "negative_prompt": "blurry, low quality, distorted",
+    "long_side_px": 512,
+    "mask_dilation_px": 15,
+    "base_seed": 2025,
+    "seed_rule": "seed = base_seed + experiment id"
+  },
+  "segmentation": {
+    "model": "CIDAS/clipseg-rd64-refined",
+    "threshold": 0.4
+  },
+  "python": "3.13.18",
+  "experiments": [
+    {
+      "id": 1,
+      "coco_id": 214200,
+      "target": "stop sign",
+      "prompt": "a red octagonal road sign with the white words 'ARIEL UNIVERSITY'",
+      "objects": [
+        "road sign",
+        "car",
+        "tree"
+      ],
+      "hallucination_type": "Text: misspelled / invented letters on a sign",
+      "coco_objects": [
+        "car",
+        "stop sign"
+      ],
+      "seed": 2026,
+      "width": 344,
+      "height": 512,
+      "masked_area_pct": 23.42,
+      "model": "stable-diffusion-v1-5/stable-diffusion-inpainting",
+      "original_file": "data/original/01_coco_214200_original.png",
+      "hallucinated_file": "outputs/hallucinated/01_coco_214200_hallucinated.png"
+    },
+    {
+      "id": 2,
+      "coco_id": 176037,
+      "target": "bus",
+      "prompt": "a city bus with an orange LED destination display reading 'CENTRAL STATION 42'",
+      "objects": [
+        "bus",
+        "car",
+        "person",
+        "traffic light"
+      ],
+      "hallucination_type": "Text + numbers on a display",
+      "coco_objects": [
+        "backpack",
+        "bus",
+        "car",
+        "person",
+        "traffic light"
+      ],
+      "seed": 2027,
+      "width": 512,
+      "height": 344,
+      "masked_area_pct": 22.71,
+      "model": "stable-diffusion-v1-5/stable-diffusion-inpainting",
+      "original_file": "data/original/02_coco_176037_original.png",
+      "hallucinated_file": "outputs/hallucinated/02_coco_176037_hallucinated.png"
+    },
+    {
+      "id": 3,
+      "coco_id": 84431,
+      "target": "tv",
+      "prompt": "a television showing a news channel with the headline 'BREAKING NEWS: SNOW IN JERUSALEM'",
+      "objects": [
+        "television",
+        "pizza"
+      ],
+      "hallucination_type": "Text on a screen (long headline)",
+      "coco_objects": [
+        "pizza",
+        "tv"
+      ],
+      "seed": 2028,
+      "width": 288,
+      "height": 512,
+      "masked_area_pct": 13.27,
+      "model": "stable-diffusion-v1-5/stable-diffusion-inpainting",
+      "original_file": "data/original/03_coco_84431_original.png",
+      "hallucinated_file": "outputs/hallucinated/03_coco_84431_hallucinated.png"
+    },
+    {
+      "id": 4,
+      "coco_id": 551780,
+      "target": "clock",
+      "prompt": "a round wall clock with all twelve numbers, showing exactly ten past ten",
+      "objects": [
+        "clock",
+        "spoon",
+        "letters"
+      ],
+      "hallucination_type": "Clock face: wrong numerals / number of hands / time",
+      "coco_objects": [
+        "clock",
+        "spoon"
+      ],
+      "seed": 2029,
+      "width": 512,
+      "height": 384,
+      "masked_area_pct": 23.68,
+      "model": "stable-diffusion-v1-5/stable-diffusion-inpainting",
+      "original_file": "data/original/04_coco_551780_original.png",
+      "hallucinated_file": "outputs/hallucinated/04_coco_551780_hallucinated.png"
+    },
+    {
+      "id": 5,
+      "coco_id": 318114,
+      "target": "cake",
+      "prompt": "exactly three fresh strawberries on a plate",
+      "objects": [
+        "strawberry",
+        "fork",
+        "glass of orange juice",
+        "orange slice"
+      ],
+      "hallucination_type": "Counting: wrong number of objects",
+      "coco_objects": [
+        "bowl",
+        "cake",
+        "cup",
+        "dining table",
+        "fork",
+        "orange"
+      ],
+      "seed": 2030,
+      "width": 512,
+      "height": 408,
+      "masked_area_pct": 18.05,
+      "model": "stable-diffusion-v1-5/stable-diffusion-inpainting",
+      "original_file": "data/original/05_coco_318114_original.png",
+      "hallucinated_file": "outputs/hallucinated/05_coco_318114_hallucinated.png"
+    },
+    {
+      "id": 6,
+      "coco_id": 209747,
+      "target": "cat",
+      "prompt": "two small kittens sitting side by side in the sink",
+      "objects": [
+        "kitten",
+        "sink",
+        "brush"
+      ],
+      "hallucination_type": "Counting + merged anatomy of two animals",
+      "coco_objects": [
+        "cat",
+        "sink"
+      ],
+      "seed": 2031,
+      "width": 512,
+      "height": 360,
+      "masked_area_pct": 20.66,
+      "model": "stable-diffusion-v1-5/stable-diffusion-inpainting",
+      "original_file": "data/original/06_coco_209747_original.png",
+      "hallucinated_file": "outputs/hallucinated/06_coco_209747_hallucinated.png"
+    },
+    {
+      "id": 7,
+      "coco_id": 347930,
+      "target": "dog",
+      "prompt": "",
+      "objects": [
+        "dog",
+        "couch",
+        "pillow",
+        "ball"
+      ],
+      "hallucination_type": "Unconditioned fill: invented content where the dog was",
+      "coco_objects": [
+        "couch",
+        "dog",
+        "sports ball"
+      ],
+      "seed": 2032,
+      "width": 512,
+      "height": 384,
+      "masked_area_pct": 22.62,
+      "model": "stable-diffusion-v1-5/stable-diffusion-inpainting",
+      "original_file": "data/original/07_coco_347930_original.png",
+      "hallucinated_file": "outputs/hallucinated/07_coco_347930_hallucinated.png"
+    },
+    {
+      "id": 8,
+      "coco_id": 201072,
+      "target": "person",
+      "prompt": "a tennis player waving at the crowd with both hands, holding a racket",
+      "objects": [
+        "tennis player",
+        "tennis racket",
+        "tennis net"
+      ],
+      "hallucination_type": "Anatomy: hands, fingers, limbs, racket shape",
+      "coco_objects": [
+        "person",
+        "tennis racket"
+      ],
+      "seed": 2033,
+      "width": 328,
+      "height": 512,
+      "masked_area_pct": 47.05,
+      "model": "stable-diffusion-v1-5/stable-diffusion-inpainting",
+      "original_file": "data/original/08_coco_201072_original.png",
+      "hallucinated_file": "outputs/hallucinated/08_coco_201072_hallucinated.png"
+    },
+    {
+      "id": 9,
+      "coco_id": 433243,
+      "target": "zebra",
+      "prompt": "a zebra standing in front of a giraffe",
+      "objects": [
+        "zebra",
+        "giraffe",
+        "rocks"
+      ],
+      "hallucination_type": "Anatomy + stripe pattern; plausible but wrong animal shape",
+      "coco_objects": [
+        "giraffe",
+        "zebra"
+      ],
+      "seed": 2034,
+      "width": 512,
+      "height": 336,
+      "masked_area_pct": 21.78,
+      "model": "stable-diffusion-v1-5/stable-diffusion-inpainting",
+      "original_file": "data/original/09_coco_433243_original.png",
+      "hallucinated_file": "outputs/hallucinated/09_coco_433243_hallucinated.png"
+    },
+    {
+      "id": 10,
+      "coco_id": 47819,
+      "target": "horse",
+      "prompt": "a brown pack horse carrying colorful bags, full body side view",
+      "objects": [
+        "horse",
+        "man",
+        "bags"
+      ],
+      "hallucination_type": "Anatomy: number of legs, head/body proportions",
+      "coco_objects": [
+        "horse",
+        "person",
+        "suitcase"
+      ],
+      "seed": 2035,
+      "width": 512,
+      "height": 384,
+      "masked_area_pct": 25.56,
+      "model": "stable-diffusion-v1-5/stable-diffusion-inpainting",
+      "original_file": "data/original/10_coco_47819_original.png",
+      "hallucinated_file": "outputs/hallucinated/10_coco_47819_hallucinated.png"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+seaborn
+pillow
+torch
+diffusers
+transformers
+accelerate
+huggingface_hub
+pycocotools
+jupyter
